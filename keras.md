@@ -1,3 +1,13 @@
+★★★★★★★★        
+https://tykimos.github.io/2017/03/08/CNN_Getting_Started/   
+
+print("-- Predict --")
+output = model.predict_generator(test_generator, steps=5)
+np.set_printoptions(formatter={'float': lambda x: "{0:0.3f}".format(x)})
+print(test_generator.class_indices)
+print(output)
+
+
 ★★★★    
 http://3months.tistory.com/199   
 
