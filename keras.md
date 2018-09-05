@@ -1,6 +1,9 @@
 ★★★★    
 http://3months.tistory.com/199   
 
+https://tykimos.github.io/2017/03/08/CNN_Getting_Started/    
+
+
 https://keras.io/preprocessing/image/   
 
 keras로_대용량_이미지_처리하기   
