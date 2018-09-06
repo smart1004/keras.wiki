@@ -10,6 +10,8 @@ print(output)
 https://stackoverflow.com/questions/38971293/get-class-labels-from-keras-functional-model   
 
 
+https://github.com/keras-team/keras/issues/3477
+
 ★★★★    
 http://3months.tistory.com/199   
 
