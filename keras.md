@@ -7,6 +7,8 @@ np.set_printoptions(formatter={'float': lambda x: "{0:0.3f}".format(x)})
 print(test_generator.class_indices)
 print(output)
 
+https://stackoverflow.com/questions/38971293/get-class-labels-from-keras-functional-model   
+
 
 ★★★★    
 http://3months.tistory.com/199   
