@@ -9,6 +9,9 @@ print(output)
 
 https://stackoverflow.com/questions/38971293/get-class-labels-from-keras-functional-model   
 
+ㅁ How use the keras model.predict_generator to predict the probabilities of multi-labels   
+https://www.kaggle.com/questions-and-answers/52778    
+
 
 https://github.com/keras-team/keras/issues/3477
 
