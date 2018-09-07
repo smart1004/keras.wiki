@@ -1,3 +1,5 @@
+https://stackoverflow.com/questions/45806669/keras-how-to-use-predict-generator-with-imagedatagenerator   
+
 ★★★★★★★★        
 https://tykimos.github.io/2017/03/08/CNN_Getting_Started/   
 
