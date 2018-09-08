@@ -1,3 +1,5 @@
+https://medium.com/@vijayabhaskar96/tutorial-image-classification-with-keras-flow-from-directory-and-generators-95f75ebe5720    
+
 https://stackoverflow.com/questions/45806669/keras-how-to-use-predict-generator-with-imagedatagenerator   
 
 ★★★★★★★★        
