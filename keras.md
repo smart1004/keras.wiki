@@ -1,3 +1,6 @@
+★★★★★★★★   한글 전처리   
+http://3months.tistory.com/199
+
 https://www.cs.utah.edu/~cmertin/dogs+cats+redux.html   
 
 https://medium.com/@vijayabhaskar96/tutorial-image-classification-with-keras-flow-from-directory-and-generators-95f75ebe5720    
